@@ -1,0 +1,252 @@
+innings,batting_team,over,ball_in_over,batter,bowler,runs_batter,runs_total,cumulative_score
+1,Sunrisers Hyderabad,0,1,TM Head,K Rabada,0,0,0
+1,Sunrisers Hyderabad,0,2,TM Head,K Rabada,0,0,0
+1,Sunrisers Hyderabad,0,3,TM Head,K Rabada,4,4,4
+1,Sunrisers Hyderabad,0,4,TM Head,K Rabada,0,0,4
+1,Sunrisers Hyderabad,0,5,TM Head,K Rabada,0,0,4
+1,Sunrisers Hyderabad,0,6,TM Head,K Rabada,0,0,4
+1,Sunrisers Hyderabad,1,1,Abhishek Sharma,Arshdeep Singh,1,1,5
+1,Sunrisers Hyderabad,1,2,TM Head,Arshdeep Singh,0,0,5
+1,Sunrisers Hyderabad,1,3,TM Head,Arshdeep Singh,1,1,6
+1,Sunrisers Hyderabad,1,4,Abhishek Sharma,Arshdeep Singh,0,0,6
+1,Sunrisers Hyderabad,1,5,Abhishek Sharma,Arshdeep Singh,4,4,10
+1,Sunrisers Hyderabad,1,6,Abhishek Sharma,Arshdeep Singh,0,0,10
+1,Sunrisers Hyderabad,2,1,TM Head,K Rabada,4,4,14
+1,Sunrisers Hyderabad,2,2,TM Head,K Rabada,4,4,18
+1,Sunrisers Hyderabad,2,3,TM Head,K Rabada,4,4,22
+1,Sunrisers Hyderabad,2,4,TM Head,K Rabada,0,0,22
+1,Sunrisers Hyderabad,2,5,TM Head,K Rabada,2,2,24
+1,Sunrisers Hyderabad,2,6,TM Head,K Rabada,2,2,26
+1,Sunrisers Hyderabad,3,1,Abhishek Sharma,Arshdeep Singh,1,1,27
+1,Sunrisers Hyderabad,3,2,TM Head,Arshdeep Singh,0,0,27
+1,Sunrisers Hyderabad,3,3,AK Markram,Arshdeep Singh,0,0,27
+1,Sunrisers Hyderabad,3,4,AK Markram,Arshdeep Singh,0,0,27
+1,Sunrisers Hyderabad,3,5,Nithish Kumar Reddy,Arshdeep Singh,0,0,27
+1,Sunrisers Hyderabad,3,6,Nithish Kumar Reddy,Arshdeep Singh,0,1,28
+1,Sunrisers Hyderabad,3,7,Nithish Kumar Reddy,Arshdeep Singh,0,0,28
+1,Sunrisers Hyderabad,4,1,Abhishek Sharma,SM Curran,0,0,28
+1,Sunrisers Hyderabad,4,2,Abhishek Sharma,SM Curran,0,0,28
+1,Sunrisers Hyderabad,4,3,Abhishek Sharma,SM Curran,0,1,29
+1,Sunrisers Hyderabad,4,4,Abhishek Sharma,SM Curran,0,0,29
+1,Sunrisers Hyderabad,4,5,Abhishek Sharma,SM Curran,6,6,35
+1,Sunrisers Hyderabad,4,6,Abhishek Sharma,SM Curran,4,4,39
+1,Sunrisers Hyderabad,4,7,Abhishek Sharma,SM Curran,0,0,39
+1,Sunrisers Hyderabad,5,1,Nithish Kumar Reddy,HV Patel,0,0,39
+1,Sunrisers Hyderabad,5,2,Nithish Kumar Reddy,HV Patel,1,1,40
+1,Sunrisers Hyderabad,5,3,RA Tripathi,HV Patel,0,0,40
+1,Sunrisers Hyderabad,5,4,RA Tripathi,HV Patel,0,0,40
+1,Sunrisers Hyderabad,5,5,RA Tripathi,HV Patel,0,0,40
+1,Sunrisers Hyderabad,5,6,RA Tripathi,HV Patel,0,0,40
+1,Sunrisers Hyderabad,6,1,Nithish Kumar Reddy,Harpreet Brar,1,1,41
+1,Sunrisers Hyderabad,6,2,RA Tripathi,Harpreet Brar,0,0,41
+1,Sunrisers Hyderabad,6,3,RA Tripathi,Harpreet Brar,0,0,41
+1,Sunrisers Hyderabad,6,4,RA Tripathi,Harpreet Brar,4,4,45
+1,Sunrisers Hyderabad,6,5,RA Tripathi,Harpreet Brar,0,1,46
+1,Sunrisers Hyderabad,6,6,Nithish Kumar Reddy,Harpreet Brar,1,1,47
+1,Sunrisers Hyderabad,7,1,Nithish Kumar Reddy,SM Curran,4,4,51
+1,Sunrisers Hyderabad,7,2,Nithish Kumar Reddy,SM Curran,0,0,51
+1,Sunrisers Hyderabad,7,3,Nithish Kumar Reddy,SM Curran,0,0,51
+1,Sunrisers Hyderabad,7,4,Nithish Kumar Reddy,SM Curran,1,1,52
+1,Sunrisers Hyderabad,7,5,RA Tripathi,SM Curran,2,2,54
+1,Sunrisers Hyderabad,7,6,RA Tripathi,SM Curran,2,2,56
+1,Sunrisers Hyderabad,8,1,Nithish Kumar Reddy,Harpreet Brar,1,1,57
+1,Sunrisers Hyderabad,8,2,RA Tripathi,Harpreet Brar,1,1,58
+1,Sunrisers Hyderabad,8,3,Nithish Kumar Reddy,Harpreet Brar,1,1,59
+1,Sunrisers Hyderabad,8,4,RA Tripathi,Harpreet Brar,1,1,60
+1,Sunrisers Hyderabad,8,5,Nithish Kumar Reddy,Harpreet Brar,0,0,60
+1,Sunrisers Hyderabad,8,6,Nithish Kumar Reddy,Harpreet Brar,1,1,61
+1,Sunrisers Hyderabad,9,1,Nithish Kumar Reddy,HV Patel,1,1,62
+1,Sunrisers Hyderabad,9,2,RA Tripathi,HV Patel,1,1,63
+1,Sunrisers Hyderabad,9,3,Nithish Kumar Reddy,HV Patel,1,1,64
+1,Sunrisers Hyderabad,9,4,RA Tripathi,HV Patel,0,0,64
+1,Sunrisers Hyderabad,9,5,H Klaasen,HV Patel,1,1,65
+1,Sunrisers Hyderabad,9,6,Nithish Kumar Reddy,HV Patel,1,1,66
+1,Sunrisers Hyderabad,10,1,Nithish Kumar Reddy,Harpreet Brar,0,0,66
+1,Sunrisers Hyderabad,10,2,Nithish Kumar Reddy,Harpreet Brar,4,4,70
+1,Sunrisers Hyderabad,10,3,Nithish Kumar Reddy,Harpreet Brar,6,6,76
+1,Sunrisers Hyderabad,10,4,Nithish Kumar Reddy,Harpreet Brar,1,1,77
+1,Sunrisers Hyderabad,10,5,H Klaasen,Harpreet Brar,0,0,77
+1,Sunrisers Hyderabad,10,6,H Klaasen,Harpreet Brar,4,4,81
+1,Sunrisers Hyderabad,11,1,Nithish Kumar Reddy,K Rabada,0,0,81
+1,Sunrisers Hyderabad,11,2,Nithish Kumar Reddy,K Rabada,1,1,82
+1,Sunrisers Hyderabad,11,3,H Klaasen,K Rabada,0,0,82
+1,Sunrisers Hyderabad,11,4,H Klaasen,K Rabada,1,1,83
+1,Sunrisers Hyderabad,11,5,Nithish Kumar Reddy,K Rabada,6,6,89
+1,Sunrisers Hyderabad,11,6,Nithish Kumar Reddy,K Rabada,1,1,90
+1,Sunrisers Hyderabad,12,1,Nithish Kumar Reddy,SM Curran,6,6,96
+1,Sunrisers Hyderabad,12,2,Nithish Kumar Reddy,SM Curran,1,1,97
+1,Sunrisers Hyderabad,12,3,H Klaasen,SM Curran,0,0,97
+1,Sunrisers Hyderabad,12,4,H Klaasen,SM Curran,2,2,99
+1,Sunrisers Hyderabad,12,5,H Klaasen,SM Curran,1,1,100
+1,Sunrisers Hyderabad,12,6,Nithish Kumar Reddy,SM Curran,0,0,100
+1,Sunrisers Hyderabad,13,1,H Klaasen,HV Patel,0,0,100
+1,Sunrisers Hyderabad,13,2,Abdul Samad,HV Patel,1,1,101
+1,Sunrisers Hyderabad,13,3,Nithish Kumar Reddy,HV Patel,1,1,102
+1,Sunrisers Hyderabad,13,4,Abdul Samad,HV Patel,4,4,106
+1,Sunrisers Hyderabad,13,5,Abdul Samad,HV Patel,4,4,110
+1,Sunrisers Hyderabad,13,6,Abdul Samad,HV Patel,0,1,111
+1,Sunrisers Hyderabad,13,7,Abdul Samad,HV Patel,0,0,111
+1,Sunrisers Hyderabad,14,1,Nithish Kumar Reddy,Harpreet Brar,0,0,111
+1,Sunrisers Hyderabad,14,2,Nithish Kumar Reddy,Harpreet Brar,4,4,115
+1,Sunrisers Hyderabad,14,3,Nithish Kumar Reddy,Harpreet Brar,6,6,121
+1,Sunrisers Hyderabad,14,4,Nithish Kumar Reddy,Harpreet Brar,4,4,125
+1,Sunrisers Hyderabad,14,5,Nithish Kumar Reddy,Harpreet Brar,6,6,131
+1,Sunrisers Hyderabad,14,6,Nithish Kumar Reddy,Harpreet Brar,2,2,133
+1,Sunrisers Hyderabad,15,1,Abdul Samad,HV Patel,1,1,134
+1,Sunrisers Hyderabad,15,2,Nithish Kumar Reddy,HV Patel,1,1,135
+1,Sunrisers Hyderabad,15,3,Abdul Samad,HV Patel,2,2,137
+1,Sunrisers Hyderabad,15,4,Abdul Samad,HV Patel,4,4,141
+1,Sunrisers Hyderabad,15,5,Abdul Samad,HV Patel,4,4,145
+1,Sunrisers Hyderabad,15,6,Abdul Samad,HV Patel,1,1,146
+1,Sunrisers Hyderabad,16,1,Abdul Samad,Arshdeep Singh,4,4,150
+1,Sunrisers Hyderabad,16,2,Abdul Samad,Arshdeep Singh,0,0,150
+1,Sunrisers Hyderabad,16,3,Abdul Samad,Arshdeep Singh,0,0,150
+1,Sunrisers Hyderabad,16,4,Shahbaz Ahmed,Arshdeep Singh,1,1,151
+1,Sunrisers Hyderabad,16,5,Nithish Kumar Reddy,Arshdeep Singh,0,0,151
+1,Sunrisers Hyderabad,16,6,PJ Cummins,Arshdeep Singh,1,1,152
+1,Sunrisers Hyderabad,17,1,PJ Cummins,K Rabada,0,0,152
+1,Sunrisers Hyderabad,17,2,PJ Cummins,K Rabada,2,2,154
+1,Sunrisers Hyderabad,17,3,PJ Cummins,K Rabada,0,1,155
+1,Sunrisers Hyderabad,17,4,PJ Cummins,K Rabada,0,0,155
+1,Sunrisers Hyderabad,17,5,B Kumar,K Rabada,0,0,155
+1,Sunrisers Hyderabad,17,6,B Kumar,K Rabada,0,0,155
+1,Sunrisers Hyderabad,17,7,B Kumar,K Rabada,0,1,156
+1,Sunrisers Hyderabad,18,1,B Kumar,Arshdeep Singh,2,2,158
+1,Sunrisers Hyderabad,18,2,B Kumar,Arshdeep Singh,1,1,159
+1,Sunrisers Hyderabad,18,3,Shahbaz Ahmed,Arshdeep Singh,0,0,159
+1,Sunrisers Hyderabad,18,4,Shahbaz Ahmed,Arshdeep Singh,4,4,163
+1,Sunrisers Hyderabad,18,5,Shahbaz Ahmed,Arshdeep Singh,0,1,164
+1,Sunrisers Hyderabad,18,6,Shahbaz Ahmed,Arshdeep Singh,6,6,170
+1,Sunrisers Hyderabad,18,7,Shahbaz Ahmed,Arshdeep Singh,1,1,171
+1,Sunrisers Hyderabad,19,1,Shahbaz Ahmed,SM Curran,1,1,172
+1,Sunrisers Hyderabad,19,2,B Kumar,SM Curran,1,1,173
+1,Sunrisers Hyderabad,19,3,Shahbaz Ahmed,SM Curran,1,1,174
+1,Sunrisers Hyderabad,19,4,B Kumar,SM Curran,2,2,176
+1,Sunrisers Hyderabad,19,5,B Kumar,SM Curran,0,0,176
+1,Sunrisers Hyderabad,19,6,JD Unadkat,SM Curran,6,6,182
+2,Punjab Kings,0,1,S Dhawan,B Kumar,0,0,0
+2,Punjab Kings,0,2,S Dhawan,B Kumar,0,0,0
+2,Punjab Kings,0,3,S Dhawan,B Kumar,0,0,0
+2,Punjab Kings,0,4,S Dhawan,B Kumar,0,0,0
+2,Punjab Kings,0,5,S Dhawan,B Kumar,0,1,1
+2,Punjab Kings,0,6,JM Bairstow,B Kumar,0,0,1
+2,Punjab Kings,1,1,S Dhawan,PJ Cummins,0,0,1
+2,Punjab Kings,1,2,S Dhawan,PJ Cummins,1,1,2
+2,Punjab Kings,1,3,JM Bairstow,PJ Cummins,0,0,2
+2,Punjab Kings,1,4,JM Bairstow,PJ Cummins,0,0,2
+2,Punjab Kings,1,5,P Simran Singh,PJ Cummins,0,0,2
+2,Punjab Kings,1,6,P Simran Singh,PJ Cummins,0,0,2
+2,Punjab Kings,2,1,S Dhawan,B Kumar,4,4,6
+2,Punjab Kings,2,2,S Dhawan,B Kumar,1,1,7
+2,Punjab Kings,2,3,P Simran Singh,B Kumar,0,0,7
+2,Punjab Kings,2,4,P Simran Singh,B Kumar,0,0,7
+2,Punjab Kings,2,5,P Simran Singh,B Kumar,4,4,11
+2,Punjab Kings,2,6,P Simran Singh,B Kumar,0,0,11
+2,Punjab Kings,3,1,S Dhawan,PJ Cummins,0,0,11
+2,Punjab Kings,3,2,S Dhawan,PJ Cummins,1,1,12
+2,Punjab Kings,3,3,SM Curran,PJ Cummins,1,1,13
+2,Punjab Kings,3,4,S Dhawan,PJ Cummins,1,1,14
+2,Punjab Kings,3,5,SM Curran,PJ Cummins,0,0,14
+2,Punjab Kings,3,6,SM Curran,PJ Cummins,0,0,14
+2,Punjab Kings,4,1,S Dhawan,B Kumar,2,2,16
+2,Punjab Kings,4,2,S Dhawan,B Kumar,4,4,20
+2,Punjab Kings,4,3,S Dhawan,B Kumar,0,0,20
+2,Punjab Kings,4,4,S Dhawan,B Kumar,0,0,20
+2,Punjab Kings,4,5,Sikandar Raza,B Kumar,0,0,20
+2,Punjab Kings,4,6,Sikandar Raza,B Kumar,0,0,20
+2,Punjab Kings,5,1,SM Curran,T Natarajan,4,4,24
+2,Punjab Kings,5,2,SM Curran,T Natarajan,0,0,24
+2,Punjab Kings,5,3,SM Curran,T Natarajan,2,2,26
+2,Punjab Kings,5,4,SM Curran,T Natarajan,0,0,26
+2,Punjab Kings,5,5,SM Curran,T Natarajan,0,0,26
+2,Punjab Kings,5,6,SM Curran,T Natarajan,1,1,27
+2,Punjab Kings,6,1,SM Curran,Nithish Kumar Reddy,4,4,31
+2,Punjab Kings,6,2,SM Curran,Nithish Kumar Reddy,0,0,31
+2,Punjab Kings,6,3,SM Curran,Nithish Kumar Reddy,1,1,32
+2,Punjab Kings,6,4,Sikandar Raza,Nithish Kumar Reddy,0,0,32
+2,Punjab Kings,6,5,Sikandar Raza,Nithish Kumar Reddy,4,4,36
+2,Punjab Kings,6,6,Sikandar Raza,Nithish Kumar Reddy,4,4,40
+2,Punjab Kings,7,1,SM Curran,JD Unadkat,6,6,46
+2,Punjab Kings,7,2,SM Curran,JD Unadkat,1,1,47
+2,Punjab Kings,7,3,Sikandar Raza,JD Unadkat,0,0,47
+2,Punjab Kings,7,4,Sikandar Raza,JD Unadkat,1,1,48
+2,Punjab Kings,7,5,SM Curran,JD Unadkat,0,0,48
+2,Punjab Kings,7,6,SM Curran,JD Unadkat,1,1,49
+2,Punjab Kings,8,1,SM Curran,Nithish Kumar Reddy,0,0,49
+2,Punjab Kings,8,2,SM Curran,Nithish Kumar Reddy,1,1,50
+2,Punjab Kings,8,3,Sikandar Raza,Nithish Kumar Reddy,1,1,51
+2,Punjab Kings,8,4,SM Curran,Nithish Kumar Reddy,0,0,51
+2,Punjab Kings,8,5,SM Curran,Nithish Kumar Reddy,6,6,57
+2,Punjab Kings,8,6,SM Curran,Nithish Kumar Reddy,1,1,58
+2,Punjab Kings,9,1,SM Curran,T Natarajan,0,0,58
+2,Punjab Kings,9,2,Shashank Singh,T Natarajan,1,1,59
+2,Punjab Kings,9,3,Sikandar Raza,T Natarajan,1,1,60
+2,Punjab Kings,9,4,Shashank Singh,T Natarajan,4,4,64
+2,Punjab Kings,9,5,Shashank Singh,T Natarajan,0,0,64
+2,Punjab Kings,9,6,Shashank Singh,T Natarajan,2,2,66
+2,Punjab Kings,10,1,Sikandar Raza,JD Unadkat,6,6,72
+2,Punjab Kings,10,2,Sikandar Raza,JD Unadkat,0,0,72
+2,Punjab Kings,10,3,Sikandar Raza,JD Unadkat,0,0,72
+2,Punjab Kings,10,4,Sikandar Raza,JD Unadkat,1,1,73
+2,Punjab Kings,10,5,Shashank Singh,JD Unadkat,0,0,73
+2,Punjab Kings,10,6,Shashank Singh,JD Unadkat,1,1,74
+2,Punjab Kings,11,1,Shashank Singh,Shahbaz Ahmed,1,1,75
+2,Punjab Kings,11,2,Sikandar Raza,Shahbaz Ahmed,1,1,76
+2,Punjab Kings,11,3,Shashank Singh,Shahbaz Ahmed,1,1,77
+2,Punjab Kings,11,4,Sikandar Raza,Shahbaz Ahmed,6,6,83
+2,Punjab Kings,11,5,Sikandar Raza,Shahbaz Ahmed,0,0,83
+2,Punjab Kings,11,6,Sikandar Raza,Shahbaz Ahmed,1,1,84
+2,Punjab Kings,12,1,Sikandar Raza,PJ Cummins,1,1,85
+2,Punjab Kings,12,2,Shashank Singh,PJ Cummins,1,1,86
+2,Punjab Kings,12,3,Sikandar Raza,PJ Cummins,0,0,86
+2,Punjab Kings,12,4,Sikandar Raza,PJ Cummins,0,0,86
+2,Punjab Kings,12,5,Sikandar Raza,PJ Cummins,1,1,87
+2,Punjab Kings,12,6,Shashank Singh,PJ Cummins,4,4,91
+2,Punjab Kings,13,1,Sikandar Raza,JD Unadkat,0,0,91
+2,Punjab Kings,13,2,JM Sharma,JD Unadkat,1,1,92
+2,Punjab Kings,13,3,Shashank Singh,JD Unadkat,1,1,93
+2,Punjab Kings,13,4,JM Sharma,JD Unadkat,2,2,95
+2,Punjab Kings,13,5,JM Sharma,JD Unadkat,2,2,97
+2,Punjab Kings,13,6,JM Sharma,JD Unadkat,0,0,97
+2,Punjab Kings,14,1,Shashank Singh,T Natarajan,1,1,98
+2,Punjab Kings,14,2,JM Sharma,T Natarajan,1,1,99
+2,Punjab Kings,14,3,Shashank Singh,T Natarajan,1,1,100
+2,Punjab Kings,14,4,JM Sharma,T Natarajan,4,4,104
+2,Punjab Kings,14,5,JM Sharma,T Natarajan,0,0,104
+2,Punjab Kings,14,6,JM Sharma,T Natarajan,1,1,105
+2,Punjab Kings,15,1,JM Sharma,Nithish Kumar Reddy,2,2,107
+2,Punjab Kings,15,2,JM Sharma,Nithish Kumar Reddy,0,1,108
+2,Punjab Kings,15,3,JM Sharma,Nithish Kumar Reddy,6,6,114
+2,Punjab Kings,15,4,JM Sharma,Nithish Kumar Reddy,0,0,114
+2,Punjab Kings,15,5,Ashutosh Sharma,Nithish Kumar Reddy,1,1,115
+2,Punjab Kings,15,6,Shashank Singh,Nithish Kumar Reddy,1,1,116
+2,Punjab Kings,15,7,Ashutosh Sharma,Nithish Kumar Reddy,0,0,116
+2,Punjab Kings,16,1,Shashank Singh,B Kumar,4,4,120
+2,Punjab Kings,16,2,Shashank Singh,B Kumar,4,4,124
+2,Punjab Kings,16,3,Shashank Singh,B Kumar,1,1,125
+2,Punjab Kings,16,4,Ashutosh Sharma,B Kumar,1,1,126
+2,Punjab Kings,16,5,Shashank Singh,B Kumar,4,4,130
+2,Punjab Kings,16,6,Shashank Singh,B Kumar,0,1,131
+2,Punjab Kings,16,7,Shashank Singh,B Kumar,0,1,132
+2,Punjab Kings,16,8,Shashank Singh,B Kumar,1,1,133
+2,Punjab Kings,17,1,Shashank Singh,PJ Cummins,1,1,134
+2,Punjab Kings,17,2,Ashutosh Sharma,PJ Cummins,4,4,138
+2,Punjab Kings,17,3,Ashutosh Sharma,PJ Cummins,4,4,142
+2,Punjab Kings,17,4,Ashutosh Sharma,PJ Cummins,1,1,143
+2,Punjab Kings,17,5,Shashank Singh,PJ Cummins,1,1,144
+2,Punjab Kings,17,6,Ashutosh Sharma,PJ Cummins,0,0,144
+2,Punjab Kings,18,1,Shashank Singh,T Natarajan,1,1,145
+2,Punjab Kings,18,2,Ashutosh Sharma,T Natarajan,4,4,149
+2,Punjab Kings,18,3,Ashutosh Sharma,T Natarajan,0,0,149
+2,Punjab Kings,18,4,Ashutosh Sharma,T Natarajan,1,1,150
+2,Punjab Kings,18,5,Shashank Singh,T Natarajan,4,4,154
+2,Punjab Kings,18,6,Shashank Singh,T Natarajan,0,0,154
+2,Punjab Kings,19,1,Ashutosh Sharma,JD Unadkat,6,6,160
+2,Punjab Kings,19,2,Ashutosh Sharma,JD Unadkat,0,1,161
+2,Punjab Kings,19,3,Ashutosh Sharma,JD Unadkat,0,1,162
+2,Punjab Kings,19,4,Ashutosh Sharma,JD Unadkat,6,6,168
+2,Punjab Kings,19,5,Ashutosh Sharma,JD Unadkat,2,2,170
+2,Punjab Kings,19,6,Ashutosh Sharma,JD Unadkat,2,2,172
+2,Punjab Kings,19,7,Ashutosh Sharma,JD Unadkat,0,1,173
+2,Punjab Kings,19,8,Ashutosh Sharma,JD Unadkat,1,1,174
+2,Punjab Kings,19,9,Shashank Singh,JD Unadkat,6,6,180
